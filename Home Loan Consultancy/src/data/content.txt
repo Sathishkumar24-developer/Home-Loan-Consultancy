@@ -2,15 +2,15 @@
 # Use \n for line breaks, or wrap a value in "double quotes" to span several lines.
 
 # PAGE: GLOBAL
-BRAND=Your Consultancy
-PHONE=+91 98204 11223
+BRAND=The Nexora
+PHONE=+91 6381380252
 EMAIL=advisory@yourconsultancy.in
 ADDRESS=402, Pinnacle Corporate Park, Bandra Kurla Complex, Mumbai 400051
 ADDRESS_SHORT=402, Pinnacle Corporate Park, BKC, Mumbai 400051
 HOURS=Monday – Saturday: 9:30 AM – 7:00 PM
 MAPS_LABEL=BKC Financial District, Mumbai
 CTA_BOOK=Book a Consultation
-WHATSAPP_NUMBER=919820411223
+WHATSAPP_NUMBER=916381380252
 WHATSAPP_TEMPLATE="Hello {brand}, I'd like to book a consultation.\nName: {name}\nPhone: {phone}\nLoan amount: {amount}\n\n{message}"
 FOOTER_TAGLINE=Independent home loan advisory helping Indian homebuyers secure lower rates and faster bank sanctions.
 FOOTER_NOTE=Loan sanction is at the sole discretion of partner banks.
