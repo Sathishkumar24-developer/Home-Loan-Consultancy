@@ -1,0 +1,105 @@
+# Editable site content. Format: "# PAGE: NAME" headings, then KEY=VALUE lines.
+# Use \n for line breaks, or wrap a value in "double quotes" to span several lines.
+
+# PAGE: GLOBAL
+BRAND=Your Consultancy
+PHONE=+91 98204 11223
+EMAIL=advisory@yourconsultancy.in
+ADDRESS=402, Pinnacle Corporate Park, Bandra Kurla Complex, Mumbai 400051
+ADDRESS_SHORT=402, Pinnacle Corporate Park, BKC, Mumbai 400051
+HOURS=Monday – Saturday: 9:30 AM – 7:00 PM
+MAPS_LABEL=BKC Financial District, Mumbai
+CTA_BOOK=Book a Consultation
+WHATSAPP_NUMBER=919820411223
+WHATSAPP_TEMPLATE="Hello {brand}, I'd like to book a consultation.\nName: {name}\nPhone: {phone}\nLoan amount: {amount}\n\n{message}"
+FOOTER_TAGLINE=Independent home loan advisory helping Indian homebuyers secure lower rates and faster bank sanctions.
+FOOTER_NOTE=Loan sanction is at the sole discretion of partner banks.
+FAQ_TITLE=Frequently Asked Questions
+FAQ_SUB=Clear answers on documents, interest rates, eligibility, and balance transfers.
+FAQ_1_Q=What documents are required for a home loan?
+FAQ_1_A=Salaried applicants need PAN, Aadhaar, last 3 months salary slips, 6 months bank statements, and Form 16. Self-employed applicants need 2–3 years ITR with computation, balance sheet, and business proof, along with property agreement copies.
+FAQ_2_Q=What are the current home loan interest rates?
+FAQ_2_A=Rates start from about 8.35% p.a. and vary by bank, loan amount, credit score and profile. We compare 15+ lenders and show you the best-fit offer.
+FAQ_3_Q=How long does home loan processing and approval take?
+FAQ_3_A=With a pre-vetted file, sanction typically takes 5–7 working days. Disbursement depends on legal and technical checks of the property.
+FAQ_4_Q=How is my home loan eligibility calculated?
+FAQ_4_A=Banks look at income, existing EMIs, age, credit score and property value. A common rule is that total EMIs should stay within 40–50% of net monthly income.
+FAQ_5_Q=Can I transfer my existing home loan to another bank for a lower rate?
+FAQ_5_A=Yes. A balance transfer can cut your rate and EMI. We compare switching costs against savings before recommending it.
+
+# PAGE: HOME
+HERO_BADGE=Trusted home loan experts
+HERO_TITLE=Your dream home, made\neasy with the right home loan
+HERO_SUB=Compare interest rates across 15+ leading Indian banks, get end-to-end doorstep documentation help, and secure faster loan sanctions with zero hidden charges.
+STAT_1_VALUE=1500+
+STAT_1_LABEL=Loans approved
+STAT_2_VALUE=15+
+STAT_2_LABEL=Partner banks
+STAT_3_VALUE=10+
+STAT_3_LABEL=Years experience
+LOANS_TITLE=Loan solutions tailored to your goals
+LOANS_SUB=Whether you are buying your first flat or refinancing an existing mortgage, we structure the right bank offer.
+EMI_TITLE=Quick EMI Estimator
+EMI_SUB=Adjust the sliders to preview your monthly instalment before applying.
+WHY_TITLE=Why homebuyers choose Your Consultancy
+WHY_SUB=We represent your financial interest, not a single bank's sales target.
+STEPS_TITLE=How it works in 4 simple steps
+STEPS_SUB=From your first enquiry to keys in hand, our process stays predictable and clear.
+PARTNERS_LABEL=OUR 15+ BANKING & HOUSING FINANCE PARTNERS
+TESTIMONIALS_TITLE=Trusted by 1500+ Indian families
+TESTIMONIALS_SUB=Real stories from homebuyers who saved time and interest through our advisory.
+CTA_TITLE=Ready to check your lowest eligible home loan rate?
+CTA_SUB=Speak with a senior advisor today—zero obligation and zero hidden fees.
+CTA_WHATSAPP_TEXT=Hi, I'd like to check my lowest eligible home loan rate.
+
+# PAGE: ABOUT
+BADGE=About Your Consultancy
+TITLE=Decade-long banking expertise,\ndedicated to your home
+SUB=We simplify Indian home finance by matching every borrower with the bank that values their profile best.
+FOUNDER_NAME=Arvind Mehta
+FOUNDER_ROLE=Founder & Principal Mortgage Advisor
+STAT_1_VALUE=1500+
+STAT_1_LABEL=Home loans approved
+STAT_2_VALUE=Rs. 650Cr+
+STAT_2_LABEL=Total loans disbursed
+STAT_3_VALUE=15+
+STAT_3_LABEL=Partner banks & HFCs
+STAT_4_VALUE=10+ Yrs
+STAT_4_LABEL=Advisory track record
+MISSION=To empower every Indian homebuyer with transparent rate comparisons, honest eligibility advice, and stress-free loan execution—saving them both time and lakhs in lifetime interest.
+VISION=To be India's most trusted independent mortgage consultancy, known for banking-grade integrity, zero hidden fees, and lifelong guidance from first purchase to loan closure.
+
+# PAGE: LOANS
+BADGE=Loan Products
+TITLE=Home loan options for\nevery stage of ownership
+SUB=Compare interest ranges, tenures, and key features across all five mortgage categories, then enquire directly on WhatsApp.
+HOME_RANGE=8.35% – 9.25% p.a.
+HOME_TENURE=Up to 30 Years
+PLOT_RANGE=8.65% – 9.60% p.a.
+PLOT_TENURE=Up to 15 Years
+BALANCE_RANGE=8.35% – 8.95% p.a.
+BALANCE_TENURE=Up to 30 Years
+TOPUP_RANGE=8.60% – 9.75% p.a.
+TOPUP_TENURE=Up to 20 Years
+CONSTRUCTION_RANGE=8.45% – 9.35% p.a.
+CONSTRUCTION_TENURE=Up to 30 Years
+HELP_TITLE=Not sure which loan fits best?
+HELP_SUB=Calculate your monthly EMI or speak with our senior advisors for a tailored bank comparison sheet.
+
+# PAGE: EMI
+BADGE=Financial Planning Tool
+TITLE=Home Loan EMI Calculator
+SUB=Plan your monthly budget accurately with instant principal vs. interest breakdowns.
+DEFAULT_AMOUNT=3000000
+DEFAULT_RATE=8.5
+DEFAULT_YEARS=20
+
+# PAGE: CONTACT
+BADGE=Get in Touch
+TITLE=Speak with a Home Loan Advisor
+SUB=Share your requirement below and send it straight to our senior advisory desk on WhatsApp for a fast callback.
+FORM_TITLE=Request to Book a Consultation
+FORM_SUB=Fill in your details and tap Send on WhatsApp—your message opens prefilled for instant review.
+QUESTION_1=What documents do I need for a home loan?
+QUESTION_2=Can you help me transfer my existing loan to a lower rate?
+QUESTION_3=What is the maximum loan amount I am eligible for?
