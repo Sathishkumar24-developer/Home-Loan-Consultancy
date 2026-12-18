@@ -22,7 +22,7 @@ WHATSAPP_TEMPLATE="Hello {brand}, I'd like to book a consultation.\nName: {name}
 FOOTER_TAGLINE=The Nexora Solutions — Home, flat, and property loan consultancy in Chennai since 2014, supporting salaried and self-employed borrowers 24/7.
 FOOTER_NOTE=
 # Schema / SEO settings. Set SITE_URL to your live domain (e.g. https://www.example.com); if empty the request origin is used.
-SITE_URL=
+SITE_URL=https://home-loan-consultancy.pages.dev
 FOUNDING_YEAR=2014
 PRICE_RANGE=₹50 consultation fee
 BUSINESS_DESC=Home, flat and property loan consultancy in Chennai for salaried IT professionals and self-employed business owners, established in 2014 with 3–5 day loan sanction support and 24/7 availability.

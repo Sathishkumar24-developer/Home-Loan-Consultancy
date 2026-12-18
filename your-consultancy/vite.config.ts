@@ -1,11 +1,11 @@
 import { sveltekit } from '@sveltejs/kit/vite';
-import adapter from '@sveltejs/adapter-node';
+import adapter from '@sveltejs/adapter-static';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
   plugins: [
     sveltekit({
-      adapter: adapter(),
+      adapter: adapter({ pages: 'build', assets: 'build', strict: true }),
       alias: { '$lib': 'src/lib' },
       // CSP lives here so SvelteKit can add nonces/hashes for its own inline bootstrap script.
       csp: {

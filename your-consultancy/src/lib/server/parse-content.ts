@@ -1,5 +1,5 @@
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+// Cloudflare has no file system at runtime, so content.txt is bundled at build time.
+import raw from '../../data/content.txt?raw';
 
 export type Content = Record<string, Record<string, string>>;
 export type Faq = { q: string; a: string };
@@ -48,7 +48,7 @@ export function parseContent(raw: string): Content {
 
 export function loadContent(): Content {
   let parsed: Content = {};
-  try { parsed = parseContent(readFileSync(resolve(process.cwd(), 'src/data/content.txt'), 'utf8')); }
+  try { parsed = parseContent(raw); }
   catch { /* fall back to defaults */ }
   const merged: Content = {};
   for (const p of new Set([...Object.keys(DEFAULTS), ...Object.keys(parsed)]))

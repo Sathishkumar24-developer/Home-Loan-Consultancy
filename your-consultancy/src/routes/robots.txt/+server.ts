@@ -1,3 +1,4 @@
+export const prerender = true;
 import { loadContent } from '$lib/server/parse-content';
 import { siteOrigin } from '$lib/server/seo';
 

@@ -1,3 +1,4 @@
+export const prerender = true;
 import { loadContent } from '$lib/server/parse-content';
 import { PAGE_BY_PATH, siteOrigin } from '$lib/server/seo';
 
