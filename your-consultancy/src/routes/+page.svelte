@@ -1,13 +1,10 @@
 <script lang="ts">
   import Faq from '$lib/components/Faq.svelte';
-  import Slider from '$lib/components/Slider.svelte';
-  import { calcEmi, inr } from '$lib/emi';
-  import { list } from '$lib/content';
+  import EmiCalculator from '$lib/components/EmiCalculator.svelte';
+    import { list } from '$lib/content';
   import { buildWaUrl } from '$lib/whatsapp';
   let { data } = $props();
   const h = $derived(data.content.HOME), g = $derived(data.content.GLOBAL);
-  let amt = $state(3000000), rate = $state(8.5), yrs = $state(20);
-  const r = $derived(calcEmi(amt, rate, yrs));
   const waCta = $derived(buildWaUrl(g.WHATSAPP_NUMBER, h.CTA_WHATSAPP_TEXT ?? '') ?? '#');
   const icons = ['⌂', '▦', '▲', '⚒', '⇄'], whyIcons = ['★', 'ϟ', '◈', '✆'];
   const loans = $derived(list(h, 'LOAN', ['TITLE', 'DESC'] as const));
@@ -17,7 +14,7 @@
 </script>
 <section class="dark hero"><div class="wrap hero-g">
   <div><span class="badge">{h.HERO_BADGE}</span><h1 class="pre">{h.HERO_TITLE}</h1><p class="sub">{h.HERO_SUB}</p>
-    <div class="btns"><a class="btn gold" href="/contact-us">{g.CTA_BOOK}</a><a class="btn ghost" href="/emi-calculator">{h.HERO_CTA2}</a></div></div>
+    <div class="btns"><a class="btn gold" href="/contact-us">{g.CTA_BOOK}</a><a class="btn ghost" href="/#emi-calculator">{h.HERO_CTA2}</a></div></div>
   <div>{#each [1, 2, 3] as n}<div class="stat"><b>{h[`STAT_${n}_VALUE`]}</b>{h[`STAT_${n}_LABEL`]}</div>{/each}</div>
 </div></section>
 
@@ -26,15 +23,7 @@
   <div class="grid g5">{#each loans as l, i}<div class="card"><span class="ico">{icons[i]}</span><h3>{l.TITLE}</h3><p>{l.DESC}</p></div>{/each}</div>
 </div></section>
 
-<section class="sec alt"><div class="wrap est">
-  <div class="card" style="padding:28px"><h2 style="font-size:20px">{h.EMI_TITLE}</h2><p class="sub" style="font-size:13px">{h.EMI_SUB}</p>
-    <Slider label={h.EMI_LABEL_AMOUNT} bind:value={amt} min={500000} max={20000000} step={100000} fmt={inr} />
-    <Slider label={h.EMI_LABEL_RATE} bind:value={rate} min={6.5} max={14} step={0.1} fmt={(n: number) => n.toFixed(1) + '% p.a.'} />
-    <Slider label={h.EMI_LABEL_TENURE} bind:value={yrs} min={1} max={30} step={1} fmt={(n: number) => n + ' years'} /></div>
-  <div class="res"><small>{h.EMI_OUT_EMI}</small><div class="big">{inr(r.emi)}</div>
-    <div class="two" style="margin:16px 0"><div><small>{h.EMI_OUT_INTEREST}</small><br /><b>{inr(r.interest)}</b></div><div><small>{h.EMI_OUT_TOTAL}</small><br /><b>{inr(r.total)}</b></div></div>
-    <a class="btn gold" style="display:block" href="/emi-calculator">{h.EMI_CTA}</a></div>
-</div></section>
+<EmiCalculator title={h.EMI_TITLE} sub={h.EMI_SUB} e={data.content.EMI} />
 
 <section class="sec"><div class="wrap"><h2 class="t">{h.WHY_TITLE}</h2><p class="sub">{h.WHY_SUB}</p>
   <div class="grid g4">{#each why as w, i}<div class="card" style="background:#f9fafc"><span class="ico">{whyIcons[i]}</span><h3>{w.TITLE}</h3><p>{w.DESC}</p></div>{/each}</div></div></section>

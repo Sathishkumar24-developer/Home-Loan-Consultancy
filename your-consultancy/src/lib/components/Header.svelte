@@ -2,7 +2,7 @@
   import { page } from '$app/state';
   let { brand, cta }: { brand: string; cta: string } = $props();
   let open = $state(false);
-  const links = [['/', 'Home'], ['/about-us', 'About'], ['/loans', 'Loans'], ['/emi-calculator', 'EMI Calculator'], ['/contact-us', 'Contact']];
+  const links = [['/', 'Home'], ['/about-us', 'About'], ['/loans', 'Loans'], ['/#emi-calculator', 'EMI Calculator'], ['/contact-us', 'Contact']];
 </script>
 <header class="hdr"><div class="wrap row">
   <a href="/" class="logo"><span class="mark">⌂</span>{brand}</a>

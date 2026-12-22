@@ -16,6 +16,6 @@
     <ul class="feat" style="margin-top:14px">{#each it.f as x}<li>{x}</li>{/each}</ul>
     <a class="btn wa" style="display:block" href={wa(it.t)} target="_blank" rel="noopener noreferrer">{l.WA_LABEL}</a></div>{/each}
   <div class="card dark" style="display:flex;flex-direction:column;gap:10px"><h3 style="font-size:20px">{l.HELP_TITLE}</h3><p style="color:#c6d2e8;flex:1">{l.HELP_SUB}</p>
-    <a class="btn gold" href="/emi-calculator">{l.HELP_BTN1}</a><a class="btn ghost" href="/contact-us">{g.CTA_BOOK}</a></div>
+    <a class="btn gold" href="/#emi-calculator">{l.HELP_BTN1}</a><a class="btn ghost" href="/contact-us">{g.CTA_BOOK}</a></div>
 </div></div></section>
 <Faq items={data.faqs} title={l.FAQ_TITLE ?? g.FAQ_TITLE} sub={l.FAQ_SUB ?? g.FAQ_SUB} />

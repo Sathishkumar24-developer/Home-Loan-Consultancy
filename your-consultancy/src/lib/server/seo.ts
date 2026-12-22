@@ -2,11 +2,11 @@ import type { Content, Faq } from './parse-content';
 
 /** URL → content page key. Paths must match the route folders in src/routes. */
 export const PAGE_BY_PATH: Record<string, string> = {
-  '/': 'HOME', '/about-us': 'ABOUT', '/loans': 'LOANS', '/emi-calculator': 'EMI', '/contact-us': 'CONTACT'
+  '/': 'HOME', '/about-us': 'ABOUT', '/loans': 'LOANS', '/contact-us': 'CONTACT'
 };
 export const PATH_BY_PAGE: Record<string, string> = Object.fromEntries(Object.entries(PAGE_BY_PATH).map(([p, k]) => [k, p]));
-const CRUMB: Record<string, string> = { HOME: 'Home', ABOUT: 'About Us', LOANS: 'Loan Solutions', EMI: 'EMI Calculator', CONTACT: 'Contact Us' };
-const PAGE_TYPE: Record<string, string> = { HOME: 'WebPage', ABOUT: 'AboutPage', LOANS: 'WebPage', EMI: 'WebPage', CONTACT: 'ContactPage' };
+const CRUMB: Record<string, string> = { HOME: 'Home', ABOUT: 'About Us', LOANS: 'Loan Solutions', CONTACT: 'Contact Us' };
+const PAGE_TYPE: Record<string, string> = { HOME: 'WebPage', ABOUT: 'AboutPage', LOANS: 'WebPage', CONTACT: 'ContactPage' };
 
 export const siteOrigin = (c: Content, fallback: string) => (c.GLOBAL.SITE_URL || fallback).trim().replace(/\/+$/, '');
 
@@ -54,8 +54,8 @@ export function buildSeo(c: Content, key: string | null, urlOrigin: string, faqL
     }));
     graph.push({ '@type': 'ItemList', '@id': url + '#services', name: p.TITLE, itemListElement: items });
   }
-  if (key === 'EMI') {
-    graph.push({ '@type': 'WebApplication', '@id': url + '#calculator', name: p.TITLE, description: p.SUB, url, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: 'en-IN', provider: { '@id': bizId } });
+  if (key === 'HOME') {
+    graph.push({ '@type': 'WebApplication', '@id': url + '#calculator', name: p.EMI_TITLE, description: p.EMI_SUB, url: url + '#emi-calculator', applicationCategory: 'FinanceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: 'en-IN', provider: { '@id': bizId } });
   }
   if (faqList.length) {
     graph.push({
